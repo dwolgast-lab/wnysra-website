@@ -1,0 +1,8 @@
+{
+  "DemoDate": "2026-12-15",
+  "ExpiringWithinDays": 60,
+  "NameAliases": { "Izzie Stevens": "Izzy Stevens" },
+  "ExtraMembers": [
+    { "ID": 4, "Name": "Miranda Bailey", "Role": "Administrator", "License": null, "Upgrade Eligible": null, "Expiry": null }
+  ]
+}

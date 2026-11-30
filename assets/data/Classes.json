@@ -1,0 +1,68 @@
+[
+  {
+    "Number": 101,
+    "Date": "2026-12-11",
+    "StartTime": "08:00",
+    "EndTime": "16:00",
+    "Venue": "James Hotel",
+    "Name": "First Time Referee",
+    "Type": "Licensing",
+    "Eligible Levels": [
+      "FirstTime Referee"
+    ],
+    "Instructor1": "Izzie Stevens",
+    "Instructor2": null,
+    "Instructor3": "N/A"
+  },
+  {
+    "Number": 102,
+    "Date": "2026-12-16",
+    "StartTime": "18:00",
+    "EndTime": "20:30",
+    "Venue": "Bynum HS",
+    "Name": "Advanced Recertification",
+    "Type": "Recert",
+    "Eligible Levels": [
+      "Referee",
+      "Regional Referee",
+      "Emeritus Regional Referee",
+      "Emeritus National Referee"
+    ],
+    "Instructor1": null,
+    "Instructor2": null,
+    "Instructor3": null
+  },
+  {
+    "Number": 103,
+    "Date": "2026-12-22",
+    "StartTime": "18:00",
+    "EndTime": "20:30",
+    "Venue": "St. Egregious Church",
+    "Name": "Mentor/Coach In-Service",
+    "Type": "In-Service",
+    "Eligible Levels": [
+      "Mentor",
+      "Mentor+",
+      "Referee Coach",
+      "National Referee Coach"
+    ],
+    "Instructor1": null,
+    "Instructor2": null,
+    "Instructor3": null
+  },
+  {
+    "Number": 104,
+    "Date": "2026-12-29",
+    "StartTime": "09:00",
+    "EndTime": "11:00",
+    "Venue": "Bynum HS",
+    "Name": "Regional Fitness Test",
+    "Type": "Fitness",
+    "Eligible Levels": [
+      "Regional Referee"
+    ],
+    "Instructor1": null,
+    "Instructor2": null,
+    "Instructor3": null
+  }
+]

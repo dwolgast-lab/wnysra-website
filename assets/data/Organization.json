@@ -1,0 +1,8 @@
+{
+  "Registrations": { "Referee": 1336, "Regional Referee": 8, "National Assistant Referee": 2 },
+  "PendingRegistrations": 76,
+  "Finance": {
+    "Revenue": { "Actual": 85760, "Budget": 91900 },
+    "Expenses": { "Actual": 75200, "Budget": 85000 }
+  }
+}

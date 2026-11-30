@@ -4,13 +4,56 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>WNYSRA Dashboard</title>
+  <meta name="theme-color" content="#06274a">
+  <title>WNY State Referee Association Dashboard</title>
+  <link rel="icon" href="assets/logos/wnysra-crest.png">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <main>
-    <h1>WNYSRA Dashboard</h1>
-    <p>Wireframe coming soon.</p>
-  </main>
+  <a class="skip" href="#main">Skip to dashboard</a>
+  <header class="topbar">
+    <button id="menuBtn" class="icon-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <img class="crest" src="assets/logos/wnysra-crest.png" alt="" width="317" height="384">
+    <b class="org">WNY State Referee Association</b>
+    <label class="switcher"><span>View as</span><select id="userSelect"></select></label>
+  </header>
+  <div class="scrim" id="scrim"></div>
+  <nav id="nav" aria-label="Main" inert>
+    <div class="nav-head">
+      <span>Menu</span>
+      <button id="pinBtn" class="icon-btn" aria-pressed="false" aria-label="Pin menu" title="Pin menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l-1 6 4 4H6l4-4zM12 14v6"/></svg>
+      </button>
+    </div>
+    <ul>
+      <li><a href="#main" id="navHome" aria-current="page">Dashboard</a></li>
+      <li><a href="#" data-dead>My profile</a></li>
+      <li><a href="#" data-dead>Documents and forms</a></li>
+      <li><a href="#" data-dead>Laws of the Game</a></li>
+      <li><a href="#" data-dead>Contact the association</a></li>
+    </ul>
+    <h2>Connected systems</h2>
+    <ul>
+      <li><a href="#" data-dead>Assignr</a></li>
+      <li><a href="#" data-dead>US Soccer Learning Center</a></li>
+      <li><a href="#" data-dead>US Soccer RefEval</a></li>
+      <li><a href="#" data-dead>Officials Management System</a></li>
+    </ul>
+  </nav>
+  <div class="page">
+    <section class="hero" aria-label="Signed-in user">
+      <div class="wrap">
+        <div><h1 id="userName">Loading…</h1><p id="userRoles"></p></div>
+        <label class="demo-date"><span>Demo date</span><input type="date" id="demoDate"></label>
+      </div>
+      <div class="wrap"><div class="tabs" role="tablist" aria-label="Your roles" id="tabs"></div></div>
+    </section>
+    <main id="main" class="wrap" tabindex="-1"></main>
+    <footer class="wrap">Wireframe with sample data. Not connected to live systems.</footer>
+  </div>
+  <div id="toast" role="status"></div>
+  <script src="js/app.js"></script>
 </body>
 </html>
