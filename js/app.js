@@ -156,7 +156,7 @@ function render() {
   const mine = roles();
   if (!mine.some(r => r.key === state.role)) state.role = mine[0].key;
   $('userName').textContent = state.user.name;
-  $('userRoles').textContent = mine.map(r => r.label).join(', ');
+  $('userRoles').innerHTML = mine.map(r => r.label).join(' <span class="star" aria-hidden="true">★</span> ');
   $('tabs').innerHTML = mine.map((r, i) => `<button role="tab" id="tab${i}" data-role="${r.key}" aria-controls="panel"
     aria-selected="${r.key === state.role}" tabindex="${r.key === state.role ? 0 : -1}">${r.label}</button>`).join('');
   const role = mine.find(r => r.key === state.role);
