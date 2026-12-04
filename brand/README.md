@@ -44,6 +44,8 @@ Contrast rules (WCAG AA, 4.5:1 for body text):
 
 Neutrals come from a slate ramp: `ink-body` #1E293B, `ink-muted` #475569, `hairline` #CBD5E1, `surface-subtle` #E2E8F0.
 
+Status colors are for app states only (licenses, requirements), never for marketing. Each text color sits on its own fill: `status-ok` #176B3F on `status-ok-bg` #DFF3E7, `status-warn` #7A4A00 on `status-warn-bg` #FFE6AD, `status-error` #A51D24 on `status-error-bg` #FBDFE0.
+
 ## Type
 
 | Role | Family | Where |
@@ -98,13 +100,10 @@ Real referees in real WNY parks, mid-match, in kit, managing play. Warm natural 
 | `logos/` | The six approved marks (JPEG masters until the vector files arrive). |
 | `photography/`, `applications/`, `reference/` | Campaign hero, merch mockups and the designer's identity sheet. |
 
-The dashboard in this repo does not load `tokens.css` yet. Its own `css/styles.css` predates this system.
+The dashboard loads `tokens.css` before `css/styles.css`, which uses the token names directly or through short aliases (`--navy`, `--display`, ...). The only local color is `--bg`, the dashboard's page ground.
 
 ## Open items
 
-- The dashboard sets headings in Saira Semi Condensed; this system names Barlow Condensed. Pick one and update the other.
-- `css/styles.css` already defines `--ink`, `--muted` and `--line` with slightly different values, plus status colors (green, amber, red) this system lacks. Importing `tokens.css` as-is would override `--ink`. Map the dashboard's variables onto these tokens before wiring it in.
-- The dashboard uses 10px rounded tab corners; this system defaults to square corners.
 - `assets/logos/Shield-shaped WNY crest on transparency.png` is a transparent crest that is better for web use than the JPEG in `logos/`.
 - Vector (SVG or AI) masters for all six marks.
 - The logotype font named on the identity sheet is unconfirmed.

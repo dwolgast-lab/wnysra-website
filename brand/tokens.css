@@ -16,6 +16,12 @@
   --gold-text: #6B5014;
   --on-brand: #FFFFFF;
   --focus-ring: #2364AA;
+  --status-ok: #176B3F;
+  --status-ok-bg: #DFF3E7;
+  --status-warn: #7A4A00;
+  --status-warn-bg: #FFE6AD;
+  --status-error: #A51D24;
+  --status-error-bg: #FBDFE0;
 }
 
 [data-theme="dark"] {
