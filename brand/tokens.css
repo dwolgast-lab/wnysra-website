@@ -1,0 +1,59 @@
+/* WNY State Referee Association — generated from tokens.json. Edit tokens.json, not this file. */
+
+:root, [data-theme="light"] {
+  --brand-navy: #0F2442;
+  --brand-blue: #2364AA;
+  --brand-gold: #C4A052;
+  --brand-white: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-subtle: #E2E8F0;
+  --surface-inverse: #0F2442;
+  --ink: #0F2442;
+  --ink-body: #1E293B;
+  --ink-muted: #475569;
+  --hairline: #CBD5E1;
+  --accent-text: #154173;
+  --gold-text: #6B5014;
+  --on-brand: #FFFFFF;
+  --focus-ring: #2364AA;
+}
+
+[data-theme="dark"] {
+  --surface: #0F2442;
+  --surface-subtle: #154173;
+  --surface-inverse: #154173;
+  --ink: #FFFFFF;
+  --ink-body: #E2E8F0;
+  --ink-muted: #CBD5E1;
+  --hairline: #475569;
+  --accent-text: #C4A052;
+  --gold-text: #C4A052;
+  --focus-ring: #C4A052;
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-icon: 22%;
+  --radius-full: 9999px;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.display-xl { font-family: var(--font-display); font-size: 96px; line-height: 0.92; font-weight: 800; letter-spacing: -0.02em; }
+.display-lg { font-family: var(--font-display); font-size: 52px; line-height: 1.04; font-weight: 800; letter-spacing: -0.015em; }
+.heading { font-family: var(--font-display); font-size: 32px; line-height: 1.1; font-weight: 700; }
+.subheading { font-family: var(--font-display); font-size: 20px; line-height: 1.3; font-weight: 700; }
+.eyebrow { font-family: var(--font-display); font-size: 13px; line-height: 1.3; font-weight: 700; letter-spacing: 0.04em; }
+.body-lg { font-family: var(--font-body); font-size: 19px; line-height: 1.5; font-weight: 400; }
+.body { font-family: var(--font-body); font-size: 16px; line-height: 1.65; font-weight: 400; }
+.small { font-family: var(--font-body); font-size: 14px; line-height: 1.45; font-weight: 500; }
+.caption { font-family: var(--font-body); font-size: 12px; line-height: 1.3; font-weight: 500; }
